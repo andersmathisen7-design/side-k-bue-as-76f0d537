@@ -1,0 +1,14 @@
+# K Bue AS
+
+- Bransje: Snekkerarbeid
+- Sted: Oslo
+- E-post: firmapost@kbue.no
+- Telefon: 901 64 254
+
+## Tjenester
+
+- Snekkerarbeid: Snekkerarbeid for deg som skal bygge, endre eller fikse noe i tre.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
